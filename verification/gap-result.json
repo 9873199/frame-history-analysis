@@ -1,0 +1,120 @@
+{
+  "connections": [
+    {
+      "connection_id": "A",
+      "capture_complete": false,
+      "requests": [
+        {
+          "connection_id": "A",
+          "request_id": "A:3",
+          "stream_id": 3,
+          "method": "GET",
+          "body_replayable": true,
+          "outcome": "not_processed",
+          "evidence": [
+            {
+              "connection_id": "A",
+              "direction": "server",
+              "frame_type": "GOAWAY",
+              "frame_type_id": 7,
+              "stream_id": 0,
+              "frame_index": 0,
+              "byte_offset": 0,
+              "frame_length": 17,
+              "role": "goaway"
+            }
+          ],
+          "replay": {
+            "allowed": true,
+            "reason": "peer_did_not_process_request",
+            "risk": "none",
+            "method_idempotent": true,
+            "body_replayable": true,
+            "outcome": "not_processed"
+          },
+          "stream_state": "open",
+          "warnings": [
+            "capture_incomplete"
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "stream_id": 3,
+          "initiator": "client",
+          "state": "open",
+          "is_server_push": false,
+          "opened": true,
+          "client_end_stream": false,
+          "server_end_stream": false,
+          "reset_by": null,
+          "reset_error_code": null,
+          "evidence": [
+            {
+              "connection_id": "A",
+              "direction": "client",
+              "frame_type": "HEADERS",
+              "frame_type_id": 1,
+              "stream_id": 3,
+              "frame_index": 0,
+              "byte_offset": 0,
+              "frame_length": 10,
+              "role": "stream_open"
+            },
+            {
+              "connection_id": "A",
+              "direction": "client",
+              "frame_type": "HEADERS",
+              "frame_type_id": 1,
+              "stream_id": 3,
+              "frame_index": 0,
+              "byte_offset": 0,
+              "frame_length": 10,
+              "role": "request_headers"
+            },
+            {
+              "connection_id": "A",
+              "direction": "client",
+              "frame_type": "HEADERS",
+              "frame_type_id": 1,
+              "stream_id": 3,
+              "frame_index": 0,
+              "byte_offset": 0,
+              "frame_length": 10,
+              "role": "headers"
+            }
+          ],
+          "warnings": []
+        }
+      ],
+      "goaways": [
+        {
+          "direction": "server",
+          "last_stream_id": 1,
+          "error_code": 0,
+          "evidence": {
+            "connection_id": "A",
+            "direction": "server",
+            "frame_type": "GOAWAY",
+            "frame_type_id": 7,
+            "stream_id": 0,
+            "frame_index": 0,
+            "byte_offset": 0,
+            "frame_length": 17,
+            "role": "goaway"
+          }
+        }
+      ],
+      "issues": [
+        {
+          "connection_id": "A",
+          "direction": "server",
+          "byte_offset": 0,
+          "frame_index": 0,
+          "message": "capture_gap_before_chunk"
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}
