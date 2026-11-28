@@ -1,0 +1,33 @@
+test_analyzer_reuse_does_not_keep_old_boundary (contract_checks_r2.Contract.test_analyzer_reuse_does_not_keep_old_boundary) ... ok
+test_caller_idempotence_does_not_relabel_execution (contract_checks_r2.Contract.test_caller_idempotence_does_not_relabel_execution) ... ok
+test_cancel_before_response_does_not_prove_not_processed (contract_checks_r2.Contract.test_cancel_before_response_does_not_prove_not_processed) ... ok
+test_chunking_keeps_outcome_and_evidence (contract_checks_r2.Contract.test_chunking_keeps_outcome_and_evidence) ... ok
+test_gap_before_proof_stays_uncertain (contract_checks_r2.Contract.test_gap_before_proof_stays_uncertain) ... FAIL
+test_goaway_does_not_leak_across_connections (contract_checks_r2.Contract.test_goaway_does_not_leak_across_connections) ... ok
+test_increasing_bound_is_not_clean_proof (contract_checks_r2.Contract.test_increasing_bound_is_not_clean_proof) ... ok
+test_mutating_input_after_return_does_not_alter_result (contract_checks_r2.Contract.test_mutating_input_after_return_does_not_alter_result) ... ok
+test_observed_response_is_preserved_and_not_replayed (contract_checks_r2.Contract.test_observed_response_is_preserved_and_not_replayed) ... ok
+test_opposite_goaway_does_not_decide_client_request (contract_checks_r2.Contract.test_opposite_goaway_does_not_decide_client_request) ... ok
+test_output_serializes_without_input_references (contract_checks_r2.Contract.test_output_serializes_without_input_references) ... ok
+test_peer_goaway_excludes_larger_client_stream (contract_checks_r2.Contract.test_peer_goaway_excludes_larger_client_stream) ... ok
+test_refused_before_response_proves_not_processed (contract_checks_r2.Contract.test_refused_before_response_proves_not_processed) ... ok
+test_response_has_independent_outcome (contract_checks_r2.Contract.test_response_has_independent_outcome) ... ok
+test_tightened_bound_uses_last_lower_value (contract_checks_r2.Contract.test_tightened_bound_uses_last_lower_value) ... ok
+test_unreplayable_body_blocks_resend (contract_checks_r2.Contract.test_unreplayable_body_blocks_resend) ... ok
+
+======================================================================
+FAIL: test_gap_before_proof_stays_uncertain (contract_checks_r2.Contract.test_gap_before_proof_stays_uncertain)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12423\contract_checks_r2.py", line 43, in test_gap_before_proof_stays_uncertain
+    r=req(result([rec('client',headers(3)),rec('server',goaway(1),gap_before=True)]));self.assertEqual(r.outcome.value,'insufficient_evidence')
+                                                                                      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'not_processed' != 'insufficient_evidence'
+- not_processed
++ insufficient_evidence
+
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.015s
+
+FAILED (failures=1)

@@ -1,0 +1,1 @@
+双向帧解析和常见重放判断都能跑，但缺段后的安全判断还没守住。新增测试只检查了单独的 gap，没有覆盖 gap 后接 GOAWAY 的组合：服务端日志缺段后给出 last_stream_id=1，请求流 3 仍被判成 not_processed，并允许无风险重放。history.py 先按 GOAWAY 下结论，后面才检查 capture_complete，可能把漏掉的处理证据当成没执行。

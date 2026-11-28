@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\execution-security30-20261125-r1\\runtime-tasks\\goaway-history\\env\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "contract_checks"
+  ],
+  "cwd": "D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12423",
+  "exit": 1
+}

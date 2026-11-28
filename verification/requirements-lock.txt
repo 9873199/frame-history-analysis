@@ -1,0 +1,13 @@
+colorama==0.4.6
+coverage==7.17.5
+hyperframe==6.1.0
+hypothesis==6.170.17
+iniconfig==2.3.1
+packaging==26.4
+pip==25.3
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+pytest-cov==7.1.0
+pytest-socket==0.8.1
+sortedcontainers==2.4.0
