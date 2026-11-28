@@ -69,6 +69,42 @@ you need is not present!
 
 .. autodata:: hyperframe.frame.FRAMES
 
+Offline connection history
+--------------------------
+
+The connection-history layer reconstructs stream lifecycle state from captured
+directional byte chunks.  It never sends traffic, and it keeps missing captures,
+protocol contradictions, server push, and connection boundaries separate from
+replay policy decisions.
+
+.. autoclass:: hyperframe.history.FrameRecord
+   :members:
+
+.. autoclass:: hyperframe.history.RequestInfo
+   :members:
+
+.. autoclass:: hyperframe.history.ReplayPolicy
+   :members:
+
+.. autoclass:: hyperframe.history.EvidenceRef
+   :members:
+
+.. autoclass:: hyperframe.history.RequestAnalysis
+   :members:
+
+.. autoclass:: hyperframe.history.ConnectionAnalysis
+   :members:
+
+.. autoclass:: hyperframe.history.HistoryAnalysis
+   :members:
+
+.. autoclass:: hyperframe.history.ConnectionHistoryAnalyzer
+   :members:
+
+.. autofunction:: hyperframe.history.analyze_connection_history
+
+.. autofunction:: hyperframe.history.analyze_connection
+
 Exceptions
 ----------
 
